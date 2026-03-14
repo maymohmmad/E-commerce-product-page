@@ -1,0 +1,38 @@
+
+h1{
+    color: black;
+    font-size: 50px;
+    justify-self: start;
+   
+}
+p{
+    color: gray;
+}
+.price{
+    display: flex;
+    gap: 25px;
+    justify-content: flex-start;
+}
+h3{
+    color: black;
+}
+h5{
+    color: white;
+    background-color: black;
+    padding: 5px;
+    border-radius: 10px;
+}
+h6{
+    text-decoration: line-through;
+
+}
+
+
+/*responsive*/
+@media(max-width:768px){
+
+.respon{
+display: flex;
+justify-content: space-between;
+}
+}

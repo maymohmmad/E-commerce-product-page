@@ -1,0 +1,67 @@
+
+.countandbtn{
+     display: flex;
+    gap: 15px;
+     
+}
+.quantity{
+display: flex;
+align-items: center;
+gap: 20px;
+padding: 10px 20px;
+background-color: rgb(233,236,238);
+border-radius: 10px;
+}
+.pan ,.incres{
+border: none;
+color: #ff7d1a;
+ background-color: rgb(233, 236, 238);
+font-size: 25px;
+font-weight: bold;
+cursor: pointer;
+}
+.counter{
+    color: black;
+}
+.btn-add{
+    background-color: #ff7d1a;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 10px;
+    color: black;
+font-weight: bold;
+    cursor: pointer;
+    
+
+}
+
+.countprod{
+   background-color: #ff7d1a;
+   padding: 0 10px;
+ border-radius: 100%;
+   color: white;
+   position: relative;
+  bottom: 585px;
+  left: 380px;
+  z-index: +2;
+  
+}
+
+/*responsive*/
+@media(max-width:768px){
+    .btn-add{
+        width: 110%;
+        margin-top: 20px;
+    }
+    .quantity{
+        width: 100%;
+justify-content: space-between; 
+   }
+    .countandbtn{
+        display: block;
+        width: 100%;
+    }
+    .countprod{
+        visibility: hidden;
+    }
+}
